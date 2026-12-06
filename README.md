@@ -111,9 +111,21 @@ Completionist, with a DEV Challenge entry every round. Each one became a real re
 Auto-refreshed twice a day by [a GitHub Action](.github/workflows/update-readme.yml) running [one small script](scripts/update-readme.mjs). The numbers come straight from the GitHub API.
 
 <!--ACTIVITY:START-->
+| when | repo | last commit |
+|---|---|---|
+| 2026-11-15 | [LogLens](https://github.com/ShreyashiGupta2310/LogLens) | [add readme file](https://github.com/ShreyashiGupta2310/LogLens/commit/636a88d0567a354ee0f98cac4f232d105d797bf1) |
+| 2026-11-12 | [Orbis](https://github.com/ShreyashiGupta2310/Orbis) | [add decisions, progress and study notes](https://github.com/ShreyashiGupta2310/Orbis/commit/012de7113ce5c00bf22a0d735c22b68dd610ab9d) |
+| 2026-11-01 | [HauntedShell](https://github.com/ShreyashiGupta2310/HauntedShell) | [updated docs/learnings.md](https://github.com/ShreyashiGupta2310/HauntedShell/commit/ae7eed4c48ebb30ce8447b85cc9c2aad60629196) |
+| 2026-10-26 | [ActWise](https://github.com/ShreyashiGupta2310/ActWise) | [add detailed flow diagrams and a step by step explanation to the read…](https://github.com/ShreyashiGupta2310/ActWise/commit/b048398779384efc876eddbffc923454ca30e34d) |
+| 2026-10-19 | [Veto](https://github.com/ShreyashiGupta2310/Veto) | [docs: add the README and a plain verification report](https://github.com/ShreyashiGupta2310/Veto/commit/4ac0378c2953ae9d5b0258b5e2318e8cc8a89e12) |
 <!--ACTIVITY:END-->
 
 <!--STATS:START-->
+```text
+public repos (own, non-fork) : 22
+stars received               : 10
+main languages (by repo)     : JavaScript (8) · TypeScript (6) · CSS (2) · Java (1) · HTML (1)
+```
 <!--STATS:END-->
 
 ---
