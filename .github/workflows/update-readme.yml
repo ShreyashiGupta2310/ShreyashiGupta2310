@@ -1,0 +1,35 @@
+name: update-readme
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # every 12 hours
+  workflow_dispatch:          # run it by hand from the Actions tab
+  push:
+    paths:
+      - "scripts/**"
+
+permissions:
+  contents: write             # the job commits the refreshed README
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Regenerate dynamic blocks
+        run: node scripts/update-readme.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit only if something changed
+        run: |
+          if git diff --quiet; then
+            echo "README unchanged, nothing to commit"
+          else
+            git config user.name  "readme-bot"
+            git config user.email "readme-bot@users.noreply.github.com"
+            git commit -am "chore: refresh README data"
+            git push
+          fi
