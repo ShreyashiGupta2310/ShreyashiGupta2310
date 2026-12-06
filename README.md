@@ -102,7 +102,7 @@ Completionist, with a DEV Challenge entry every round. Each one became a real re
   <img src="assets/badges/dev-challenge-week4.png" alt="Hacktoberfest Week 4 Challenge" height="80">
 </p>
 
-[Completionist certificate (PDF)](assets/hacktoberfest-2026-completionist.pdf)
+[Completionist certificate](assets/hacktoberfest-2026-completionist.png)
 
 ---
 
