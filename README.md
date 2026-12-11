@@ -167,4 +167,5 @@ I use AI tools as part of my development workflow, but I believe the engineering
 - Email: shreyashigupta2310@gmail.com
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/shreyashi-gupta-614767275/)
 - DEV: [My DEV Profile](https://dev.to/shreyashigupta2310)
+- GFG:[My GFG Profile (Check out the articles I wrote during the GFG Technical Scripter Challenge, where I was also a Daily Winner in the Quiz Category.)](https://www.geeksforgeeks.org/profile/shreyashigtk9m?tab=posts)
 
